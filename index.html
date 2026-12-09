@@ -7,11 +7,22 @@
 </head>
 <body>
 
-    <header id="encabezado">
+    <header id="home">
 
-        <nav id="navbar">
+        <p>
+            Altura <small>Cowork</small>
+        </p>
+
+        <nav id="navbar" aria-label="Principal">
             
-
+            <ul>
+                <li>Inicio</li>
+                <li>Nosotros</li>
+                <li>Espacios</li>
+                <li>Preguntas</li>
+                <li>Opciones</li>
+                <li>Precios</li>
+            </ul>
 
         </nav>
 
@@ -21,25 +32,193 @@
 
         <section id="hero">
 
+            <h1>
+                "Espacios que impulsan" <!-- (en color acento) --> "tu forma de trabajar" <!-- (en blanco). -->
+            </h1>
+
+            <p>
+                Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.
+            </p>
+
+            <form action="#faq">
+
+                <label for="emailhero" class="visually-hidden">Correo electronico</label>
+                <input type="emailhero" name="emailhero" id="emailhero" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+
+                <button type="submit">Reservar visita</button>
+
+            </form>
+
         </section>
         
-        <section id="nosotros">
+        <section id="about">
+
+            <span>Nosotros</span>
+            <h2>
+                Un lugar pensado para concentrarte y conectar
+            </h2>
+            <p>
+                Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto."
+            </p>
+            <a href="#spaces">Ver espacios</a>
+            <img src="" alt="Imagen de personas trabajando en un coworking">
 
         </section>
 
-        <section id="espacios">
+        <section id="spaces">
+
+            <span>Espacios</span>
+            <h2>
+                Planes para cada etapa de tu equipo
+            </h2>
+            <p>
+                Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.
+            </p>
+            <ul>
+                <li>
+                    Escritorio flexible
+                    <p>
+                        Elige cualquier puesto libre y trabaja el día que quieras.
+                    </p>
+                </li>
+                <li>
+                    Oficina privada
+                    <p>
+                        Un espacio cerrado para tu equipo, con llave y mobiliario incluido.
+                    </p>
+                </li>
+                <li>
+                    Salas de reunión
+                    <p>
+                        Resérvalas por horas, con pantalla y videollamada listas.
+                    </p>
+                </li>
+            </ul>
 
         </section>
 
-        <section id="preguntas">
+        <section id="faq">
+
+            <h2>Preguntas frecuentes</h2>
+
+            <details>
+                <summary>¿Puedo visitar antes de pagar?</summary>
+                <p>
+                    Sí. Reserva una visita gratis y trabaja un día completo con nosotros.
+                </p>
+            </details>         
+            <details>
+                <summary>¿Qué incluye la membresía?</summary>
+                <p>
+                    Internet, café, impresión básica, lockers y acceso a eventos de la comunidad.
+                </p>
+            </details>  
+            <details>
+                <summary>¿Puedo cambiar de plan?</summary>
+                <p>
+                    Claro. Puedes subir o bajar de plan cada mes sin penalidad.
+                </p>
+            </details>  
+
+            <h3>¿Quieres conocer Altura?</h3>
+            <p>
+                Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.
+            </p>
+            <form action="#faq">
+
+                <label for="emailfaq" class="visually-hidden">Correo electronico</label>
+                <input type="emailfaq" name="emailfaq" id="emailfaq" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+
+                <button type="submit">Suscribirme</button>
+
+            </form>
 
         </section>
 
-        <section id="opiniones">
+        <section id="testimonials">
+
+            <span>Opiniones</span>
+            <h2>Lo que dice nuestra comunidad</h2>
+
+            <div>
+                
+                <article>
+                    <figure>
+                        <figcaption>
+                            
+                            <img src="" alt="Laura Mejía">
+                            <span>Laura Mejía</span>
+                            <span>Diseñadora freelance</span>
+                            
+                        </figcaption>
+                        <blockquote>
+        
+                            <p>
+                                Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.
+                            </p>
+        
+                        </blockquote>
+                    </figure>
+                </article>
+
+                <article>
+                    <figure>
+                        <figcaption>
+                            
+                            <img src="" alt="Andrés Cardona">
+                            <span>Andrés Cardona</span>
+                            <span>CEO de una startup</span>
+                            
+                        </figcaption>
+                        <blockquote>
+        
+                            <p>
+                                Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.
+                            </p>
+        
+                        </blockquote>
+                    </figure>
+                </article>
+
+                <article>
+                    <figure>
+                        <figcaption>
+                            
+                            <img src="" alt="Sofía Rendón">
+                            <span>Sofía Rendón</span>
+                            <span>Desarrolladora remota</span>
+                            
+                        </figcaption>
+                        <blockquote>
+        
+                            <p>
+                                Encontré una comunidad increíble. Ya no trabajo sola desde la casa.
+                            </p>
+        
+                        </blockquote>
+                    </figure>
+                </article>
+
+            </div>
 
         </section>
 
-        <footer id="piepagina">
+        <footer id="footer">
+
+            <p>
+                © 2026 Altura Cowork. Todos los derechos reservados.
+            </p>
+
+            <nav>
+                <ul>
+                    <li>Nosotros</li>
+                    <li>Espacios</li>
+                    <li>Opiniones</li>
+                    <li>
+                        <a href="#home">Volver arriba ↑</a>
+                    </li>
+                </ul>
+            </nav>
 
         </footer>
 
